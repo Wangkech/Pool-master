@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { controller } from "../logic/controller";
+import { controller } from "../services/controller";
 const snapshot = controller.restoreData();
 
 export function useGame() {

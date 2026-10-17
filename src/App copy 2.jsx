@@ -1,4 +1,4 @@
-// import { controller } from "./logic/controller.js";
+// import { controller } from "./services/controller.js";
 import { useState } from "react";
 // import { useGame } from "./hooks/useGame.js";
 import { useGameContext } from "./context/useGameContext.js";
@@ -9,7 +9,7 @@ import Container from "./components/Container";
 import AddPlayerModal from "./components/AddPlayerModal/AddPlayerModal.jsx";
 import StartNewGame from "./components/StartNewGame.jsx";
 import ActiveGameContainer from "./components/ActiveGame/ActiveGameContainer.jsx";
-// import { InGamePlayer } from "./logic/players.js";
+// import { InGamePlayer } from "./services/players.js";
 
 function App() {
   const { gameState, currentRound } = useGameContext();
