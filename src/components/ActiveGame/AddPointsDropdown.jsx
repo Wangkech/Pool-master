@@ -15,7 +15,7 @@ function AddPointsDropDown({ id, setIsAdding }) {
             }}
             className="positve-ball h-8 w-8 rounded-[50%] text-center text-xs shadow-(--base-shadow)"
           >
-            {ball.ballNo}
+            {ball.ballNo === 3 ? "6" :ball.ballNo}
           </li>
         ))}
       </ul>

@@ -16,7 +16,7 @@ function MinusPointsDropdown({ setIsFouling, id }) {
               }}
               className="positive- z-20 h-8 w-8 rounded-[50%] py-2 text-center text-xs shadow-(--base-shadow)"
             >
-              {ball.ballNo * -1}
+              {ball.ballNo === 3 ? "-6" :ball.ballNo * -1}
             </span>
           ))}
         </div>
