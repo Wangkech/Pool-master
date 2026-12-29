@@ -44,6 +44,16 @@ export function pwaConfig() {
     workbox: {
       globPatterns: ["**/*.{js,css,html,svg,png,ttf}"],
       navigateFallback: "/index.html",
+      runtimeCaching:[
+        {
+          urlPattern: ({url}) => url.pathname.startsWith("/"),
+          handler: "NetworkFirst",
+          options: {
+            cacheName:'pool-master',
+            networkTimeoutSeconds: 2,
+          }
+        }
+      ]
     },
   });
 }
